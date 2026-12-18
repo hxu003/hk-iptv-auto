@@ -1,15 +1,29 @@
 import os
+import re
 import subprocess
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.parse import urlparse
 import urllib.request
 
-KEYWORDS = [
-    "HK", "TVB", "VIUTV", "HOY", "RTHK",
-    "翡翠", "明珠", "無線", "无线", "港台", "香港", "有線", "有线", "NOW", "鳳凰", "凤凰"
+# 精确特征港台关键词（频道名或 group-title 中匹配）
+STRONG_KEYWORDS = [
+    "TVB", "VIUTV", "HOY", "RTHK",
+    "翡翠", "明珠", "無線", "无线", "港台", "香港台", "香港開電視", "香港开电视",
+    "有線", "有线", "NOW新聞", "NOW新闻", "NOW財經", "NOW财经",
+    "鳳凰", "凤凰", "J2", "明珠台", "翡翠台", "港台電視", "港台电视"
 ]
+
+# 仅在频道名称/分组字段中按独立词或明确标识匹配的词，避免误伤 URL 中的随机字母
+WORD_KEYWORDS = ["HK", "NOW"]
+
+# 明显非港台的常见干扰词（命中则直接剔除）
+EXCLUDE_KEYWORDS = [
+    "BUZAU", "ECUADOR", "4U TV", "ROZRYUKA", "FEVA TV",
+    "CCTV", "卫视", "衛視", "台灣", "台湾", "中天", "东森", "TVBS", "民视", "三立", "华视", "中视"
+]
+
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-HTTP_TIMEOUT = 6
+HTTP_TIMEOUT = 15
 FFPROBE_TIMEOUT = 8
 MAX_WORKERS = 12
 
@@ -26,9 +40,30 @@ def fetch_text(url: str) -> str:
     return ""
 
 
+def extract_channel_label(extinf: str) -> str:
+    # 提取 #EXTINF:... 最后一个逗号后面的频道名称，以及 group-title 属性
+    parts = extinf.split(",", 1)
+    ch_name = parts[1].strip() if len(parts) > 1 else extinf
+    group_match = re.search(r'group-title="([^"]*)"', extinf, flags=re.IGNORECASE)
+    group_name = group_match.group(1) if group_match else ""
+    return f"{group_name} {ch_name}".upper()
+
+
 def matches_hk(extinf: str, url: str) -> bool:
-    haystack = f"{extinf} {url}".upper()
-    return any(kw.upper() in haystack for kw in KEYWORDS)
+    label = extract_channel_label(extinf)
+    full_upper = f"{label} {url}".upper()
+
+    if any(ex.upper() in full_upper for ex in EXCLUDE_KEYWORDS):
+        return False
+
+    if any(kw.upper() in label for kw in STRONG_KEYWORDS):
+        return True
+
+    for wk in WORD_KEYWORDS:
+        if re.search(rf"(?<![A-Z0-9]){re.escape(wk.upper())}(?![A-Z0-9])", label):
+            return True
+
+    return False
 
 
 def parse_m3u(content: str):
