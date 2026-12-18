@@ -35,10 +35,10 @@ http://ktpremium.world:2095/live/80996723/20332/870527.ts
 http://ktpremium.world:2095/live/80996723/20332/492401.ts
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B8%AF%E5%8F%B0%E7%94%B5%E8%A7%8632.png" group-title="🔥港澳台频道❶",港台电视32
 http://ktpremium.world:2095/live/80996723/20332/492402.ts
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E4%BA%9A%E7%94%B5%E5%BD%B1%E5%8F%B0%E7%B2%A4.png" group-title="🔥港澳台频道❶",美亚电影台粤
+http://ktpremium.world:2095/live/80996723/20332/930001.ts
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="🔥港澳台频道❶",翡翠台
 http://ktpremium.world:2095/live/80996723/20332/492383.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="🔥港澳台频道❶",翡翠台
-http://ktpremium.world:2095/live/80996723/20332/25972.ts
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E9%BB%84%E9%87%91%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="🔥港澳台频道❶",黄金翡翠台
 http://ktpremium.world:2095/live/80996723/20332/910935.ts
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/HOY%2076.png" group-title="🔥港澳台频道❶",HOY 76
@@ -65,3 +65,71 @@ http://ktpremium.world:2095/live/80996723/20332/25977.ts
 http://ktpremium.world:2095/live/80996723/20332/877042.ts
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/ViuTV.png" group-title="🔥港澳台频道❶",ViuTV
 http://ktpremium.world:2095/live/80996723/20332/870528.ts
+#EXTINF:-1,DJVinCent-全粤语Electro港台女声唱K必点粤听粤过瘾DJ串烧
+https://mp4.djuu.com/c2/16/2026/b355cd7e4ac8489d.m4a
+#EXTINF:-1,DjMcYummy-全粤语Electro音乐纷花游乐场不只爱情港台串烧
+https://mp4.djuu.com/c2/16/2026/2813bff6a8388701.m4a
+#EXTINF:-1,Dj钟仔-全粤语Electro风格港台情歌对碰吴雨霏vs关心妍DJ串烧
+https://mp4.djuu.com/c2/16/2025/0c30fc654c36ebe2.m4a
+#EXTINF:-1,HOY76 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709270.m3u8
+#EXTINF:-1,HOY77
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
+#EXTINF:-1,HOY78
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv
+#EXTINF:-1,HOY78 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709088.m3u8
+#EXTINF:-1,NOW新闻
+https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+#EXTINF:-1,NOW新闻台
+http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
+#EXTINF:-1,RTHK31 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708707.m3u8
+#EXTINF:-1,RTHK32 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708708.m3u8
+#EXTINF:-1,RTHK33
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709494.m3u8
+#EXTINF:-1,RTHK34
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708892.m3u8
+#EXTINF:-1,TVB Plus
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
+#EXTINF:-1,TVB plus备
+https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
+#EXTINF:-1,TVB 奖门人
+https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
+#EXTINF:-1,TVB 星河粤
+https://hrtv.118138.xyz/hr/VFZCIOaYn-ays-eypA.m3u8
+#EXTINF:-1,TVB1
+https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
+#EXTINF:-1,TVB亚洲剧集
+https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
+#EXTINF:-1,TVB剧场
+https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
+#EXTINF:-1,TVB剧集台
+https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
+#EXTINF:-1,TVB娱乐新闻
+https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+#EXTINF:-1,TVB少儿
+https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
+#EXTINF:-1,TVB戏曲
+https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
+#EXTINF:-1,TVB无线新闻
+https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
+#EXTINF:-1,VIUTV6
+https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
+#EXTINF:-1,ViUTV HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476937.m3u8
+#EXTINF:-1,ViuTV
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+#EXTINF:-1,ViuTVsix
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
+#EXTINF:-1,凤凰香港
+https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+#EXTINF:-1,明珠台
+https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
+#EXTINF:-1,翡翠台
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+#EXTINF:-1,翡翠台
+https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
+#EXTINF:-1,香港C+
+http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/index.m3u8
