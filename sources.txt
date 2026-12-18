@@ -1,1 +1,3 @@
 https://iptv.445569.xyz/live.m3u
+https://raw.githubusercontent.com/hxu003/hk-iptv-auto/gh-pages/hk.m3u
+https://raw.githubusercontent.com/hxu003/hk-iptv-auto/gh-pages/hk.m3u
