@@ -39,6 +39,8 @@ http://ktpremium.world:2095/live/80996723/20332/492402.ts
 http://ktpremium.world:2095/live/80996723/20332/930001.ts
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="🔥港澳台频道❶",翡翠台
 http://ktpremium.world:2095/live/80996723/20332/492383.ts
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="🔥港澳台频道❶",翡翠台
+http://ktpremium.world:2095/live/80996723/20332/25972.ts
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E9%BB%84%E9%87%91%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="🔥港澳台频道❶",黄金翡翠台
 http://ktpremium.world:2095/live/80996723/20332/910935.ts
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/HOY%2076.png" group-title="🔥港澳台频道❶",HOY 76
@@ -83,6 +85,8 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709088.m3u8
 https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 #EXTINF:-1,NOW新闻台
 http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
+#EXTINF:-1,RTHK 32
+https://hrtv.118138.xyz/hr/UlRISyAzMg.m3u8
 #EXTINF:-1,RTHK31 HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708707.m3u8
 #EXTINF:-1,RTHK32 HD
@@ -97,39 +101,41 @@ http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 #EXTINF:-1,TVB 奖门人
 https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
-#EXTINF:-1,TVB 星河粤
-https://hrtv.118138.xyz/hr/VFZCIOaYn-ays-eypA.m3u8
-#EXTINF:-1,TVB1
-https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
 #EXTINF:-1,TVB亚洲剧集
 https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
 #EXTINF:-1,TVB剧场
 https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
-#EXTINF:-1,TVB剧集台
-https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
 #EXTINF:-1,TVB娱乐新闻
 https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 #EXTINF:-1,TVB少儿
 https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
 #EXTINF:-1,TVB戏曲
 https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
+#EXTINF:-1,TVB新闻台
+https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 #EXTINF:-1,TVB无线新闻
 https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
-#EXTINF:-1,VIUTV6
-https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
+#EXTINF:-1,TVB经典台
+https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
+#EXTINF:-1,VIUTV
+https://hrtv.118138.xyz/hr/VklVVFY.m3u8
 #EXTINF:-1,ViUTV HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476937.m3u8
 #EXTINF:-1,ViuTV
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 #EXTINF:-1,ViuTVsix
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
+#EXTINF:-1,凤凰中文
+https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
+#EXTINF:-1,凤凰资讯480p
+http://ccav.zone.id/php/fh.php?id=1
 #EXTINF:-1,凤凰香港
 https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
-#EXTINF:-1,明珠台
-https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
+#EXTINF:-1,凤凰香港480p
+http://ccav.zone.id/php/fh.php?id=3
 #EXTINF:-1,翡翠台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 #EXTINF:-1,翡翠台
-https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
+http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1,香港C+
 http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/index.m3u8
