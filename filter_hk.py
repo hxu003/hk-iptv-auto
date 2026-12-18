@@ -5,19 +5,29 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.parse import urlparse
 import urllib.request
 
+# 港台频道及常见台名关键词（频道名或 group-title 中匹配）
 STRONG_KEYWORDS = [
-    "TVB", "VIUTV", "HOY", "RTHK",
+    "TVB", "TVB1", "TVBJ1", "VIUTV", "HOY", "HOY TV", "HOY资讯台", "HOY国际财经台", "RTHK",
     "翡翠", "明珠", "無線", "无线", "港台", "香港台", "香港開電視", "香港开电视",
+    "香港31", "香港32", "香港33", "香港34", "香港35", "香港C+",
     "有線", "有线", "NOW新聞", "NOW新闻", "NOW財經", "NOW财经",
-    "鳳凰", "凤凰", "J2", "明珠台", "翡翠台", "港台電視", "港台电视"
+    "鳳凰", "凤凰", "J2", "明珠台", "翡翠台", "黄金翡翠台", "华丽翡翠台",
+    "港台電視", "港台电视", "港台31", "港台32", "港台33", "港台34", "港台35",
+    "无线新闻台", "無線新聞台", "无线亚剧台", "无线功夫台", "无线千禧经典台", "无线星河台",
+    "TVB PLUS", "亚洲剧台", "粵語片台", "粤语片台", "美亞電影", "美亚电影", "華語劇", "华语剧",
+    "黄金华剧台", "有线赛马18台", "有线18", "凤凰中文", "凤凰资讯", "凤凰香港",
+    "TVB星河", "TVB亚洲武侠", "TVB娱乐新闻台", "华丽翡翠台(硬字幕)", "翡翠台4K",
+    "中天新闻", "中天新聞", "中天新闻台", "中天新聞台"
 ]
 
+# 仅在频道名称/分组字段中按独立词匹配，避免误伤 URL 中的随机字母
 WORD_KEYWORDS = ["HK"]
 
+# 明显无关的常见干扰词（命中则直接剔除）
 EXCLUDE_KEYWORDS = [
     "BUZAU", "ECUADOR", "4U TV", "ROZRYUKA", "FEVA TV",
     "NAVBHARAT", "UP NOW", "TIMES NOW",
-    "CCTV", "卫视", "衛視", "台灣", "台湾", "中天", "东森", "TVBS", "民视", "三立", "华视", "中视"
+    "CCTV", "卫视", "衛視", "台灣", "台湾", "东森", "TVBS", "民视", "三立", "华视", "中视"
 ]
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
@@ -63,16 +73,26 @@ def matches_hk(extinf: str, url: str) -> bool:
     return False
 
 
-def parse_m3u(content: str):
+def parse_playlist(content: str):
     lines = [line.strip() for line in content.splitlines() if line.strip()]
     entries = []
     current_extinf = None
     for line in lines:
         if line.startswith("#EXTINF:"):
             current_extinf = line
-        elif not line.startswith("#") and current_extinf:
+        elif line.startswith("#"):
+            continue
+        elif current_extinf:
             entries.append((current_extinf, line))
             current_extinf = None
+        elif "," in line:
+            name, url = line.rsplit(",", 1)
+            name = name.strip()
+            url = url.strip()
+            if not name or "#genre#" in name.lower():
+                continue
+            if url.startswith(("http://", "https://", "rtmp://", "rtsp://")):
+                entries.append((f"#EXTINF:-1,{name}", url))
     return entries
 
 
@@ -140,7 +160,7 @@ def main():
     for src in urls:
         try:
             text = fetch_text(src)
-            for extinf, stream_url in parse_m3u(text):
+            for extinf, stream_url in parse_playlist(text):
                 if stream_url in seen_urls:
                     continue
                 if matches_hk(extinf, stream_url):
