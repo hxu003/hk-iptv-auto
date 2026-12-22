@@ -1,78 +1,18 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="🔥港澳台频道❶",中天新闻
-http://ktpremium.world:2095/live/80996723/20332/870539.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="🔥港澳台频道❷",中天新闻
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="🔥港澳台频道❷",中天新闻
 http://dev.sugonedu.com:8081/live/999ztxw.m3u8
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="🔥港澳台频道❶",凤凰中文
-http://ktpremium.world:2095/live/80996723/20332/492398.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="🔥港澳台频道❶",凤凰中文
-http://ktpremium.world:2095/live/80996723/20332/25984.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="🔥港澳台频道❶",凤凰资讯
-http://ktpremium.world:2095/live/80996723/20332/492399.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="🔥港澳台频道❶",凤凰资讯
-http://ktpremium.world:2095/live/80996723/20332/25985.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png" group-title="🔥港澳台频道❶",凤凰香港
-http://ktpremium.world:2095/live/80996723/20332/492400.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%97%A0%E7%BA%BF%E4%BA%9A%E5%89%A7%E5%8F%B0.png" group-title="🔥港澳台频道❶",无线亚剧台
-http://ktpremium.world:2095/live/80996723/20332/945570.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%97%A0%E7%BA%BF%E5%8A%9F%E5%A4%AB%E5%8F%B0.png" group-title="🔥港澳台频道❶",无线功夫台
-http://ktpremium.world:2095/live/80996723/20332/492390.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%97%A0%E7%BA%BF%E5%8D%83%E7%A6%A7%E7%BB%8F%E5%85%B8%E5%8F%B0.png" group-title="🔥港澳台频道❶",无线千禧经典台
-http://ktpremium.world:2095/live/80996723/20332/945569.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="🔥港澳台频道❶",无线新闻台
-http://ktpremium.world:2095/live/80996723/20332/492389.ts
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="🔥港澳台频道❷",无线新闻
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%97%A0%E7%BA%BF%E6%98%9F%E6%B2%B3%E5%8F%B0.png" group-title="🔥港澳台频道❶",无线星河台
-http://ktpremium.world:2095/live/80996723/20332/492384.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" group-title="🔥港澳台频道❶",明珠台
-http://ktpremium.world:2095/live/80996723/20332/492386.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%9C%89%E7%BA%BF%E8%B5%9B%E9%A9%AC18%E5%8F%B0.png" group-title="🔥港澳台频道❶",有线赛马18台
-http://ktpremium.world:2095/live/80996723/20332/870527.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B8%AF%E5%8F%B0%E7%94%B5%E8%A7%8631.png" group-title="🔥港澳台频道❶",港台电视31
-http://ktpremium.world:2095/live/80996723/20332/492401.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B8%AF%E5%8F%B0%E7%94%B5%E8%A7%8632.png" group-title="🔥港澳台频道❶",港台电视32
-http://ktpremium.world:2095/live/80996723/20332/492402.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E4%BA%9A%E7%94%B5%E5%BD%B1%E5%8F%B0%E7%B2%A4.png" group-title="🔥港澳台频道❶",美亚电影台粤
-http://ktpremium.world:2095/live/80996723/20332/930001.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="🔥港澳台频道❶",翡翠台
-http://ktpremium.world:2095/live/80996723/20332/492383.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="🔥港澳台频道❶",翡翠台
-http://ktpremium.world:2095/live/80996723/20332/25972.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E9%BB%84%E9%87%91%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="🔥港澳台频道❶",黄金翡翠台
-http://ktpremium.world:2095/live/80996723/20332/910935.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/HOY%2076.png" group-title="🔥港澳台频道❶",HOY 76
-http://ktpremium.world:2095/live/80996723/20332/1029311.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/HOY%2077.png" group-title="🔥港澳台频道❶",HOY 77
-http://ktpremium.world:2095/live/80996723/20332/492391.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/HOY%2078.png" group-title="🔥港澳台频道❶",HOY 78
-http://ktpremium.world:2095/live/80996723/20332/492403.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/Now%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="🔥港澳台频道❶",Now新闻台
-http://ktpremium.world:2095/live/80996723/20332/1013765.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/Now%E8%B4%A2%E7%BB%8F%E5%8F%B0.png" group-title="🔥港澳台频道❶",Now财经台
-http://ktpremium.world:2095/live/80996723/20332/1013766.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%20Plus.png" group-title="🔥港澳台频道❶",TVB Plus
-http://ktpremium.world:2095/live/80996723/20332/910934.ts
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%20Plus.png" group-title="🔥港澳台频道❷",TVB Plus
 http://167.88.62.43:64012/0.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%20SUPER%20FREE.png" group-title="🔥港澳台频道❶",TVB SUPER FREE
-http://ktpremium.world:2095/live/80996723/20332/945568.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%E5%A8%B1%E4%B9%90%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="🔥港澳台频道❶",TVB娱乐新闻台
-http://ktpremium.world:2095/live/80996723/20332/918425.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%E6%98%9F%E6%B2%B3.png" group-title="🔥港澳台频道❶",TVB星河
-http://ktpremium.world:2095/live/80996723/20332/25977.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/ViuTV%206.png" group-title="🔥港澳台频道❶",ViuTV 6
-http://ktpremium.world:2095/live/80996723/20332/877042.ts
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/ViuTV.png" group-title="🔥港澳台频道❶",ViuTV
-http://ktpremium.world:2095/live/80996723/20332/870528.ts
 #EXTINF:-1,DJVinCent-全粤语Electro港台女声唱K必点粤听粤过瘾DJ串烧
 https://mp4.djuu.com/c2/16/2026/b355cd7e4ac8489d.m4a
 #EXTINF:-1,DjMcYummy-全粤语Electro音乐纷花游乐场不只爱情港台串烧
 https://mp4.djuu.com/c2/16/2026/2813bff6a8388701.m4a
 #EXTINF:-1,Dj钟仔-全粤语Electro风格港台情歌对碰吴雨霏vs关心妍DJ串烧
 https://mp4.djuu.com/c2/16/2025/0c30fc654c36ebe2.m4a
+#EXTINF:-1,HOY 78
+https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
 #EXTINF:-1,HOY76 HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709270.m3u8
 #EXTINF:-1,HOY77
@@ -97,36 +37,36 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708892.m3u8
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 #EXTINF:-1,TVB plus备
 https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
-#EXTINF:-1,TVB 华语剧
-https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
 #EXTINF:-1,TVB 奖门人
 https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
 #EXTINF:-1,TVB亚洲剧集
 https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
 #EXTINF:-1,TVB剧场
 https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
-#EXTINF:-1,TVB剧集台
-https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
-#EXTINF:-1,TVB少儿
-https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
+#EXTINF:-1,TVB娱乐新闻
+https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 #EXTINF:-1,TVB戏曲
 https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
+#EXTINF:-1,TVB新闻台
+https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 #EXTINF:-1,TVB无线新闻
 https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
 #EXTINF:-1,TVB经典台
 https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
+#EXTINF:-1,VIUTV
+https://hrtv.118138.xyz/hr/VklVVFY.m3u8
 #EXTINF:-1,ViUTV HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476937.m3u8
 #EXTINF:-1,ViuTV
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 #EXTINF:-1,ViuTVsix
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
+#EXTINF:-1,中天新闻
+https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
 #EXTINF:-1,凤凰中文
 https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
 #EXTINF:-1,凤凰香港
 https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
-#EXTINF:-1,明珠台
-https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
 #EXTINF:-1,有线18
 https://hrtv.118138.xyz/hr/5pyJ57q_MTg.m3u8
 #EXTINF:-1,翡翠台
@@ -135,5 +75,3 @@ http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1,翡翠台
 https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
-#EXTINF:-1,香港C+
-http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/index.m3u8
