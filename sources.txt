@@ -1,3 +1,3 @@
 https://iptv.445569.xyz/live.m3u
 https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt
-https://raw.githubusercontent.com/akiralereal/iptv/main/from-the-web/from-the-web.m3u
+
