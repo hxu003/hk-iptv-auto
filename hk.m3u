@@ -3,28 +3,58 @@
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="🔥港澳台频道❷",中天新闻
 http://dev.sugonedu.com:8081/live/999ztxw.m3u8
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="🔥港澳台频道❷",凤凰资讯
-http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
-#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png" group-title="🔥港澳台频道❷",凤凰香港
-http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="🔥港澳台频道❶",凤凰中文
+https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="🔥港澳台频道❶",凤凰资讯
+https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png" group-title="🔥港澳台频道❶",凤凰香港
+https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="🔥港澳台频道❷",无线新闻
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" group-title="🔥港澳台频道❶",明珠台
+https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%9C%89%E7%BA%BF18.png" group-title="🔥港澳台频道❶",有线18
+https://hrtv.118138.xyz/hr/5pyJ57q_MTg.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/NOW%E6%96%B0%E9%97%BB.png" group-title="🔥港澳台频道❶",NOW新闻
+https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%20%E5%8C%97%E4%BA%AC.png" group-title="🔥港澳台频道❶",TVB 北京
+https://hrtv.118138.xyz/hr/VFZCIOWMl-S6rA.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%20%E5%8D%8E%E8%AF%AD%E5%89%A7.png" group-title="🔥港澳台频道❶",TVB 华语剧
+https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%20%E5%A5%96%E9%97%A8%E4%BA%BA.png" group-title="🔥港澳台频道❶",TVB 奖门人
+https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%20%E7%B2%A4%E8%AF%AD%E7%89%87.png" group-title="🔥港澳台频道❶",TVB 粤语片
+https://hrtv.118138.xyz/hr/VFZCIOeypOivreeJhw.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%20Plus.png" group-title="🔥港澳台频道❷",TVB Plus
 http://167.88.62.43:64012/0.ts
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%E4%BA%9A%E6%B4%B2%E5%89%A7%E9%9B%86.png" group-title="🔥港澳台频道❶",TVB亚洲剧集
+https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%E5%89%A7%E5%9C%BA.png" group-title="🔥港澳台频道❶",TVB剧场
+https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%E5%A8%B1%E4%B9%90%E6%96%B0%E9%97%BB.png" group-title="🔥港澳台频道❶",TVB娱乐新闻
+https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="🔥港澳台频道❶",TVB新闻台
+https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="🔥港澳台频道❶",TVB无线新闻
+https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%E7%BB%8F%E5%85%B8%E5%8F%B0.png" group-title="🔥港澳台频道❶",TVB经典台
+https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%E8%AF%86%E5%8F%B9.png" group-title="🔥港澳台频道❶",TVB识叹
+https://hrtv.118138.xyz/hr/VFZC6K-G5Y-5.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%E8%AF%86%E9%A3%9F.png" group-title="🔥港澳台频道❶",TVB识食
+https://hrtv.118138.xyz/hr/VFZC6K-G6aOf.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/TVB%E9%87%91%E6%9B%B2.png" group-title="🔥港澳台频道❶",TVB金曲
+https://hrtv.118138.xyz/hr/VFZC6YeR5puy.m3u8
 #EXTINF:-1,DJVinCent-全粤语Electro港台女声唱K必点粤听粤过瘾DJ串烧
 https://mp4.djuu.com/c2/16/2026/b355cd7e4ac8489d.m4a
 #EXTINF:-1,DjMcYummy-全粤语Electro音乐纷花游乐场不只爱情港台串烧
 https://mp4.djuu.com/c2/16/2026/2813bff6a8388701.m4a
 #EXTINF:-1,Dj钟仔-全粤语Electro风格港台情歌对碰吴雨霏vs关心妍DJ串烧
 https://mp4.djuu.com/c2/16/2025/0c30fc654c36ebe2.m4a
-#EXTINF:-1,HOY 76
-https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
 #EXTINF:-1,HOY77
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
 #EXTINF:-1,HOY78
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv
-#EXTINF:-1,NOW新闻
-https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 #EXTINF:-1,NOW新闻台
 http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 #EXTINF:-1,RTHK31 HD
@@ -35,32 +65,16 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708708.m3u8
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 #EXTINF:-1,TVB plus备
 https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
-#EXTINF:-1,TVB 奖门人
-https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
-#EXTINF:-1,TVB亚洲剧集
-https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
-#EXTINF:-1,TVB剧场
-https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
-#EXTINF:-1,TVB新闻台
-https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
-#EXTINF:-1,TVB无线新闻
-https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
-#EXTINF:-1,TVB经典台
-https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
+#EXTINF:-1,TVB1
+https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
 #EXTINF:-1,ViuTV
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 #EXTINF:-1,ViuTVsix
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
-#EXTINF:-1,中天新闻
-https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
-#EXTINF:-1,凤凰中文
-https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
-#EXTINF:-1,凤凰资讯480p
-http://ccav.zone.id/php/fh.php?id=1
-#EXTINF:-1,凤凰香港
-https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1,翡翠台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+#EXTINF:-1,翡翠台
+http://211.97.63.3:3443/hls/541/index.m3u8
 #EXTINF:-1,翡翠台
 http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1,翡翠台
