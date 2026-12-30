@@ -5,10 +5,6 @@ https://mp4.djuu.com/c2/16/2026/b355cd7e4ac8489d.m4a
 https://mp4.djuu.com/c2/16/2026/2813bff6a8388701.m4a
 #EXTINF:-1,Dj钟仔-全粤语Electro风格港台情歌对碰吴雨霏vs关心妍DJ串烧
 https://mp4.djuu.com/c2/16/2025/0c30fc654c36ebe2.m4a
-#EXTINF:-1,HOY 76
-https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
-#EXTINF:-1,HOY 78
-https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
 #EXTINF:-1,HOY77
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
 #EXTINF:-1,HOY78
@@ -27,20 +23,24 @@ http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 http://167.88.62.43:64012/0.ts
 #EXTINF:-1,TVB plus备
 https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
+#EXTINF:-1,TVB戏曲
+https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
 #EXTINF:-1,TVB新闻台
 https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
-#EXTINF:-1,VIUTV
-https://hrtv.118138.xyz/hr/VklVVFY.m3u8
 #EXTINF:-1,ViuTV
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 #EXTINF:-1,ViuTVsix
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
 #EXTINF:-1,中天新闻
+https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
+#EXTINF:-1,中天新闻
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1,中天新闻
 http://dev.sugonedu.com:8081/live/999ztxw.m3u8
+#EXTINF:-1,凤凰资讯480p
+http://ccav.zone.id/php/fh.php?id=1
 #EXTINF:-1,凤凰香港
-http://bobohome.ignorelist.com:20247/fengshows?id=3
+https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1,无线新闻台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 #EXTINF:-1,翡翠台
@@ -49,7 +49,5 @@ http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 http://211.97.63.3:3443/hls/541/index.m3u8
 #EXTINF:-1,翡翠台
 http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,翡翠台
-https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
 #EXTINF:-1,香港C+
 http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/index.m3u8
